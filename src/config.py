@@ -1,0 +1,8 @@
+EMBEDDING_MODEL = "BAAI/bge-small-en-v1.5"
+LLM_MODEL = "Qwen/Qwen2-1.5B-Instruct"
+CHUNK_SIZE = 1000
+CHUNK_OVERLAP = 200
+TOP_K = 3
+SIMILARITY_THRESHOLD = 0.45
+MILVUS_URI = "./hf_rag_milvus.db"
+COLLECTION_NAME = "hf_docs_rag"
